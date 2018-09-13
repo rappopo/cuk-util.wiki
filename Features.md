@@ -1,4 +1,4 @@
-## Exposed Library
+## Exposed Libraries
 
 The following libraries are exposed and will be available to use throughout entire application:
 
