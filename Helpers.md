@@ -2,12 +2,12 @@ The following [helpers](https://github.com/rappopo/cuk/wiki/Helpers) are made av
 
 | JSON | XML | YML |
 |------|-----|-----|
-|[jsonRead](#jsonreadtext-opts)|[xmlRead](#xmlreadtext-opts-validate)|[ymlRead](#ymlreadtext-opts-safe)|
-|[jsonReadFile](#jsonreadfilefile-opts)|[xmlReadFile](#xmlreadfilefile-opts-validate)|[ymlReadFile](#ymlreadfilefile-opts-safe)|
-|[jsonWrite](#jsonwriteobj-opts)|[xmlWrite](#xmlwriteobj-opts-declaration)|[ymlWrite](#ymlwriteobj-opts-safe)|
-|[jsonWriteFile](#jsonwritefilefile-obj-opts-overwrite)|[xmlWriteFile](#xmlwritefilefile-obj-opts-declaration-overwrite)|[ymlWriteFile](#ymlwritefilefile-obj-opts-safe-overwrite)|
+|[jsonRead](#helperutiljsonreadtext-opts)|[xmlRead](#helperutilxmlreadtext-opts-validate)|[ymlRead](#helperutilymlreadtext-opts-safe)|
+|[jsonReadFile](#helperutiljsonreadfilefile-opts)|[xmlReadFile](#helperutilxmlreadfilefile-opts-validate)|[ymlReadFile](#helperutilymlreadfilefile-opts-safe)|
+|[jsonWrite](#helperutiljsonwriteobj-opts)|[xmlWrite](#helperutilxmlwriteobj-opts-declaration)|[ymlWrite](#helperutilymlwriteobj-opts-safe)|
+|[jsonWriteFile](#helperutiljsonwritefilefile-obj-opts-overwrite)|[xmlWriteFile](#helperutilxmlwritefilefile-obj-opts-declaration-overwrite)|[ymlWriteFile](#helperutilymlwritefilefile-obj-opts-safe-overwrite)|
 
-## jsonRead(text[, opts])
+## helper('util:jsonRead')(text[, opts])
 
 Read and parse json string
 
@@ -20,7 +20,7 @@ Read and parse json string
 
 Returns parsed javascript object or throw Error
 
-## jsonReadFile(file[, opts])
+## helper('util:jsonReadFile')(file[, opts])
 
 Read and parse json file
 
@@ -33,7 +33,7 @@ Read and parse json file
 
 Returns parsed javascript object or throw Error
 
-## jsonWrite(obj[, opts])
+## helper('util:jsonWrite')(obj[, opts])
 
 Serialize javascript object to its representative string
 
@@ -46,7 +46,7 @@ Serialize javascript object to its representative string
 
 Returns serialized representaton or throw Error
 
-## jsonWriteFile(file, obj[, opts[, overWrite]])
+## helper('util:jsonWriteFile')(file, obj[, opts[, overWrite]])
 
 Serialize javascript object to its representative string and saved as json file
 
@@ -61,21 +61,21 @@ Serialize javascript object to its representative string and saved as json file
 
 Returns serialized representaton or throw Error
 
-## xmlRead(text[, opts[, validate]])
+## helper('util:xmlRead')(text[, opts[, validate]])
 
-## xmlReadFile(file[, opts[, validate]])
+## helper('util:xmlReadFile')(file[, opts[, validate]])
 
-## xmlWrite(obj[, opts[, declaration]])
+## helper('util:xmlWrite')(obj[, opts[, declaration]])
 
-## xmlWriteFile(file, obj[, opts[, declaration[, overWrite]]])
+## helper('util:xmlWriteFile')(file, obj[, opts[, declaration[, overWrite]]])
 
-## ymlRead(text[, opts[, safe]])
+## helper('util:ymlRead')(text[, opts[, safe]])
 
-## ymlReadFile(file[, opts[, safe]])
+## helper('util:ymlReadFile')(file[, opts[, safe]])
 
-## ymlWrite(obj[, opts[, safe]])
+## helper('util:ymlWrite')(obj[, opts[, safe]])
 
-## ymlWriteFile(file, obj[, opts[, safe[, overWrite]]])
+## helper('util:ymlWriteFile')(file, obj[, opts[, safe[, overWrite]]])
 
 
 
