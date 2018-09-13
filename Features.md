@@ -2,9 +2,9 @@
 
 The following libraries are exposed and will be available to use throughout entire application:
 
-- YAML, instantiated with `require('js-yaml')` ([more](https://github.com/nodeca/js-yaml))
-- XML, instantiated with `require('fast-xml-parser')` ([more](https://github.com/NaturalIntelligence/fast-xml-parser))
-- CoBody, instantiated with `require('co-body')` ([more](https://github.com/cojs/co-body))
+- `yml`: instantiated with `require('js-yaml')` ([more](https://github.com/nodeca/js-yaml))
+- `xml`: instantiated with `require('fast-xml-parser')` ([more](https://github.com/NaturalIntelligence/fast-xml-parser))
+- `coBody`: instantiated with `require('co-body')` ([more](https://github.com/cojs/co-body))
 
 Example:
 
