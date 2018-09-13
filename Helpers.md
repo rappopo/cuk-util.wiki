@@ -1,4 +1,4 @@
-The following [helpers](https://github.com/rappopo/cuk/wiki/Helpers) are available to use:
+The following [helpers](https://github.com/rappopo/cuk/wiki/Helpers) are made available to use:
 
 | JSON | XML | YML |
 |------|-----|-----|
