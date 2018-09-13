@@ -1,4 +1,7 @@
-- [jsonRead](#jsonreadtextopts)
+- [jsonRead](#jsonreadtext-opts)
+- [jsonReadFile](#jsonreadfilefile-opts)
+- [jsonWrite](#jsonwriteobj-opts)
+- [jsonWriteFile](#jsonwritefilefile-obj-opts-overwrite)
 
 
 ## jsonRead(text[, opts])
