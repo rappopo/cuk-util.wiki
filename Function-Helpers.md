@@ -1,3 +1,5 @@
+The following function helpers made available:
+
 - [jsonRead](#jsonreadtext-opts)
 - [jsonReadFile](#jsonreadfilefile-opts)
 - [jsonWrite](#jsonwriteobj-opts)
