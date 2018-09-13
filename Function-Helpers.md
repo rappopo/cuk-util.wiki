@@ -1,9 +1,17 @@
-The following function helpers made available:
+The following function helpers are available to use:
 
 - [jsonRead](#jsonreadtext-opts)
 - [jsonReadFile](#jsonreadfilefile-opts)
 - [jsonWrite](#jsonwriteobj-opts)
 - [jsonWriteFile](#jsonwritefilefile-obj-opts-overwrite)
+- [xmlRead](#xmlreadtext-opts-validate)
+- [xmlReadFile](#xmlreadfilefile-opts-validate)
+- [xmlWrite](#xmlwriteobj-opts-declaration)
+- [xmlWriteFile](#xmlwritefilefile-obj-opts-declaration-overwrite)
+- [ymlRead](#ymlreadtext-opts-safe)
+- [ymlReadFile](#ymlreadfilefile-opts-safe)
+- [ymlWrite](#ymlwriteobj-opts-safe)
+- [ymlWriteFile](#ymlwritefilefile-obj-opts-safe-overwrite)
 
 
 ## jsonRead(text[, opts])
