@@ -1,3 +1,6 @@
+- [jsonRead](#jsonreadtextopts)
+
+
 ## jsonRead(text[, opts])
 
 Read and parse json string
