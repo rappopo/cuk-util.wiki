@@ -22,6 +22,6 @@ module.exports = function(cuk) {
 
 ## Added Features
 
-- Add `xml` & `yml` file format as supported format. This means, you can now use both formats in configuration files, static resource files, model schema, etc, in addition of the default `json` & `js` formats.
+- Add `xml` & `yml` as supported data/file formats. This means, you can now use both formats in configuration files, static resource files, model schema, etc; in addition of the default `json` & `js` formats.
 - [Body parser middleware](https://github.com/rappopo/cuk-http/wiki/Middleware/Body-Parser) also recognise both formats automatically
 - [Rappopo CUK REST](https://github.com/rappopo/cuk-rest) outputs will also yield results in both formats if it called accordingly
