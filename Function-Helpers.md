@@ -1,18 +1,11 @@
 The following function helpers are available to use:
 
-- [jsonRead](#jsonreadtext-opts)
-- [jsonReadFile](#jsonreadfilefile-opts)
-- [jsonWrite](#jsonwriteobj-opts)
-- [jsonWriteFile](#jsonwritefilefile-obj-opts-overwrite)
-- [xmlRead](#xmlreadtext-opts-validate)
-- [xmlReadFile](#xmlreadfilefile-opts-validate)
-- [xmlWrite](#xmlwriteobj-opts-declaration)
-- [xmlWriteFile](#xmlwritefilefile-obj-opts-declaration-overwrite)
-- [ymlRead](#ymlreadtext-opts-safe)
-- [ymlReadFile](#ymlreadfilefile-opts-safe)
-- [ymlWrite](#ymlwriteobj-opts-safe)
-- [ymlWriteFile](#ymlwritefilefile-obj-opts-safe-overwrite)
-
+| JSON | XML | YML |
+|------|-----|-----|
+|[jsonRead](#jsonreadtext-opts)|[xmlRead](#xmlreadtext-opts-validate)|[ymlRead](#ymlreadtext-opts-safe)|
+|[jsonReadFile](#jsonreadfilefile-opts)|[xmlReadFile](#xmlreadfilefile-opts-validate)|[ymlReadFile](#ymlreadfilefile-opts-safe)|
+|[jsonWrite](#jsonwriteobj-opts)|[xmlWrite](#xmlwriteobj-opts-declaration)|[ymlWrite](#ymlwriteobj-opts-safe)|
+|[jsonWriteFile](#jsonwritefilefile-obj-opts-overwrite)|[xmlWriteFile](#xmlwritefilefile-obj-opts-declaration-overwrite)|[ymlWriteFile](#ymlwritefilefile-obj-opts-safe-overwrite)|
 
 ## jsonRead(text[, opts])
 
